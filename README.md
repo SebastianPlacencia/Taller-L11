@@ -1,7 +1,7 @@
-# Taller L11, Parte 2: comparación de 802.11p, LTE-V2X y NR-V2X
+# Taller L11: comparación de 802.11p, LTE-V2X y NR-V2X
 
 Práctica de Redes Vehiculares y Heterogéneas (Universidad de Cuenca).
-Autor: Sebastián Placencia.
+Nombre: Sebastián Placencia.
 
 Se ejecuta la misma aplicación, la alerta de vehículo de emergencia (EVA) de
 VaN3Twin, sobre tres tecnologías de acceso radio, y se comparan el PRR y la
