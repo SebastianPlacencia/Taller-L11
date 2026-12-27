@@ -1,0 +1,12 @@
+Sumo: wait for socket: 1s
+Loading configuration ... done.
+***Starting server on port 3400 ***
+Loading net-file from 'src/automotive/examples/sumo_files_v2v_map/map.net.xml' ... done (30ms).
+Loading additional-files from 'src/automotive/examples/sumo_files_v2v_map/rerouter.add.xml' ... done (1ms).
+Loading done.
+Simulation version 1.12.0 started with time: 0.00
+aborted. cond="nsMs > rsvpMs", msg="An error may be generated due to the fact that the resource selection window size is higher than the resource reservation period value. Make sure that (T2-T1+1) x (1/(2^numerology)) < reservation period. Modify the values of T1, T2, numerology, and reservation period accordingly.", +2.001000000s 0 file=/home/vanet/VaN3Twin/ns-3-dev/src/nr/model/nr-ue-mac.cc, line=1267
+terminate called without an active exception
+Error: tcpip::Socket::recvAndCheck @ recv: peer shutdown
+Quitting (on error).
+Command 'build/src/automotive/examples/ns3-dev-v2v-emergencyVehicleAlert-nrv2x-optimized --sumo-gui=false --met-sup=true --mob-trace=cars_60.rou.xml --sumo-config=src/automotive/examples/sumo_files_v2v_map/map_60.sumo.cfg --simTime=60 --txPower=23 --numerologyBwpSl=0 --csv-log-cumulative=recursos_nrv2x' died with <Signals.SIGABRT: 6>.

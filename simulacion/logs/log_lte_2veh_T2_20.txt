@@ -1,0 +1,24 @@
+Sumo: wait for socket: 1s
+Loading configuration ... done.
+***Starting server on port 3400 ***
+Loading net-file from 'src/automotive/examples/sumo_files_v2v_map/map.net.xml' ... done (36ms).
+Loading additional-files from 'src/automotive/examples/sumo_files_v2v_map/rerouter.add.xml' ... done (2ms).
+Loading done.
+Simulation version 1.12.0 started with time: 0.00
+[2.80593] veh1 received a new CPMv2 from 2 with 1 perceived objects.
+[2.95893] veh2 received a new CPMv2 from 1 with 1 perceived objects.
+[2.97893] veh2 received a new CPMv2 from 1 with 1 perceived objects.
+[2.97893] veh2 received a new CPMv2 from 1 with 1 perceived objects.
+[2.99893] veh2 received a new CPMv2 from 1 with 1 perceived objects.
+[2.99893] veh2 received a new CPMv2 from 1 with 1 perceived objects.
+[3.01893] veh2 received a new CPMv2 from 1 with 1 perceived objects.
+[3.01893] veh2 received a new CPMv2 from 1 with 1 perceived objects.
+[3.03893] veh2 received a new CPMv2 from 1 with 1 perceived objects.
+[3.03893] veh2 received a new CPMv2 from 1 with 1 perceived objects.
+INFO-veh1,CAM-SENT:137,CAM-RECEIVED:135,CPM-SENT: 67,CPM-RECEIVED: 56
+INFO-veh2,CAM-SENT:135,CAM-RECEIVED:135,CPM-SENT: 58,CPM-RECEIVED: 67
+Average PRR: 0.989189
+Average latency (ms): 81.4243
+Error: tcpip::Socket::recvAndCheck @ recv: peer shutdown
+Quitting (on error).
+malloc_consolidate(): unaligned fastbin chunk detected

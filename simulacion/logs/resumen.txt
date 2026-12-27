@@ -1,0 +1,31 @@
+RESUMEN TALLER L11
+
+[error_flag]
+Invalid command-line arguments: --sim-time=5
+
+[lte_2veh_T2_20]
+Average PRR: 0.989189
+Average latency (ms): 81.4243
+Tiempo de reloj: 23 s
+
+[nr_10dBm]
+Average PRR: 0.967365
+Average latency (ms): 14.1473
+Tiempo de reloj: 952 s
+
+[nr_1tx]
+Average PRR: 0.987384
+Average latency (ms): 11.3847
+Tiempo de reloj: 624 s
+
+[nr_mu0]
+SIN RESULTADO, revisar log_nr_mu0.txt
+Tiempo de reloj: 3 s
+
+[barrido_nrv2x.csv]
+current_txpower_dBm,avg_PRR,avg_latency_ms
+10,0.967365,14.1473
+
+[recursos_nrv2x.csv]
+current_txpower_dBm,avg_PRR,avg_latency_ms
+23,0.987384,11.3847

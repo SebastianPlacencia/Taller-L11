@@ -1,0 +1,50 @@
+Invalid command-line arguments: --sim-time=5
+ [Program Options] [General Arguments]
+
+Program Options:
+    --realtime:                 Use the realtime scheduler or not [false]
+    --sumo-gui:                 Use SUMO gui or not [false]
+    --sumo-updates:             SUMO granularity [0.01]
+    --sumo-folder:              Position of sumo config files [src/automotive/examples/sumo_files_v2v_map/]
+    --mob-trace:                Name of the mobility trace file [cars.rou.xml]
+    --sumo-config:              Location and name of SUMO configuration file [src/automotive/examples/sumo_files_v2v_map/map.sumo.cfg]
+    --csv-log:                  Name of the CSV log file
+    --vehicle-visualizer:       Activate the web-based vehicle visualizer for ms-van3t [false]
+    --csv-log-cumulative:       Name of the CSV log file for the cumulative (average) PRR and latency data
+    --netstate-dump-file:       Name of the SUMO netstate-dump file containing the vehicle-related information throughout the whole simulation
+    --baseline:                 Baseline for PRR calculation [150]
+    --met-sup:                  Use the Metric supervisor or not [false]
+    --penetrationRate:          Rate of vehicles equipped with wireless communication devices [0.7]
+    --simTime:                  Simulation time in seconds [100]
+    --slBearerActivationTime:   Sidelik bearer activation time in seconds [+2s]
+    --centralFrequencyBandSl:   The central frequency to be used for Sidelink band/channel [5.89e+09]
+    --bandwidthBandSl:          The system bandwidth to be used for Sidelink [400]
+    --txPower:                  total tx power in dBm [23]
+    --tddPattern:               The TDD pattern string [UL|UL|UL|UL|UL|UL|UL|UL|UL|UL|]
+    --slBitMap:                 The Sidelink bitmap string [1|1|1|1|1|1|1|1|1|1]
+    --numerologyBwpSl:          The numerology to be used in Sidelink bandwidth part [2]
+    --slSensingWindow:          The Sidelink sensing window length in ms [100]
+    --slSelectionWindow:        The parameter which decides the minimum Sidelink selection window length in physical slots. T2min = slSelectionWindow * 2^numerology [5]
+    --slSubchannelSize:         The Sidelink subchannel size in RBs [10]
+    --slMaxNumPerReserve:       The parameter which indicates the maximum number of reserved PSCCH/PSSCH resources that can be indicated by an SCI. [3]
+    --slProbResourceKeep:       The parameter which indicates the probability with which the UE keeps the current resource when the resource reselectioncounter reaches zero. [0]
+    --slMaxTxTransNumPssch:     The parameter which indicates the maximum transmission number (including new transmission and retransmission) for PSSCH. [5]
+    --ReservationPeriod:        The resource reservation period in ms [20]
+    --enableSensing:            If true, it enables the sensing based resource selection for SL, otherwise, no sensing is applied [false]
+    --t1:                       The start of the selection window in physical slots, accounting for physical layer processing delay [2]
+    --t2:                       The end of the selection window in physical slots [81]
+    --slThresPsschRsrp:         A threshold in dBm used for sensing based UE autonomous resource selection [-128]
+    --enableChannelRandomness:  Enable shadowing and channel updates [false]
+    --channelUpdatePeriod:      The channel update period in ms [500]
+    --mcs:                      The MCS to used for sidelink []
+
+General Arguments:
+    --PrintGlobals:              Print the list of globals.
+    --PrintGroups:               Print the list of groups.
+    --PrintGroup=[group]:        Print all TypeIds of group.
+    --PrintTypeIds:              Print all TypeIds.
+    --PrintAttributes=[typeid]:  Print all attributes of typeid.
+    --PrintVersion:              Print the ns-3 version.
+    --PrintHelp:                 Print this help message.
+
+Command 'build/src/automotive/examples/ns3-dev-v2v-emergencyVehicleAlert-nrv2x-optimized --sumo-gui=false --sim-time=5' returned non-zero exit status 1.
